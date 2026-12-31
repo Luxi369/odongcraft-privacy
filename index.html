@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="천지인 만세력 - 정통 사주 리포트 (Android 앱) 공식 안내 페이지. 개발자 OdongCraft / 오동이작업실. 개인정보처리방침 및 문의 안내.">
+<title>천지인 만세력 - 정통 사주 리포트 · OdongCraft</title>
+<style>
+  :root {
+    --bg: #f4efe3;
+    --paper: #fbf8f1;
+    --paper-soft: #ede6d6;
+    --ink: #1f1c18;
+    --ink-muted: #5a5347;
+    --line: #d4cab4;
+    --line-strong: #8d826e;
+    --seal: #b43e31;
+    --seal-ink: #fffaf5;
+    --seal-soft: rgba(180, 62, 49, 0.11);
+    --jade: #275a4b;
+    --jade-soft: rgba(39, 90, 75, 0.11);
+    --font-serif: "Noto Serif KR", "Nanum Myeongjo", Georgia, "Times New Roman", serif;
+    --font-sans: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #13161b;
+      --paper: #1b2028;
+      --paper-soft: #232934;
+      --ink: #ece5d6;
+      --ink-muted: #b0a897;
+      --line: #323946;
+      --line-strong: #586173;
+      --seal: #d05445;
+      --seal-ink: #fffaf5;
+      --seal-soft: rgba(208, 84, 69, 0.17);
+      --jade: #68b89d;
+      --jade-soft: rgba(104, 184, 157, 0.16);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  body { padding: calc(18px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) calc(14px + env(safe-area-inset-left)); }
+  .page { max-width: 780px; margin: 0 auto; }
+  header.masthead {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+    padding: 10px 2px 16px; border-bottom: 1.5px solid var(--ink); margin-bottom: 20px;
+  }
+  .brand { margin: 0 0 4px; font-size: 13px; font-weight: 700; letter-spacing: 0.02em; color: var(--seal); }
+  h1 { margin: 0; font-family: var(--font-serif); font-size: clamp(24px, 6vw, 32px); line-height: 1.25; letter-spacing: -0.02em; }
+  .stamp {
+    width: 48px; height: 48px; flex-shrink: 0; border: 2px solid var(--seal); border-radius: 8px;
+    color: var(--seal); display: grid; place-items: center; font-family: var(--font-serif);
+    font-weight: 700; font-size: 13px; line-height: 1.08; text-align: center; transform: rotate(-3deg); background: var(--seal-soft);
+  }
+  .meta { font-size: 13px; color: var(--ink-muted); margin: 12px 0 20px; }
+  .meta b { color: var(--ink); }
+  .card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 14px; box-shadow: 0 6px 24px rgba(31, 28, 24, 0.06); }
+  .lead { font-family: var(--font-serif); font-size: 18px; margin: 0 0 6px; }
+  p { margin: 0 0 10px; font-size: 14.5px; }
+  .note { font-size: 13px; color: var(--ink-muted); }
+  .links { display: grid; gap: 10px; margin: 18px 0 4px; }
+  a.btn {
+    display: block; text-decoration: none; text-align: center; font-weight: 700; font-size: 15px;
+    padding: 13px 16px; border-radius: 12px; border: 1px solid var(--seal);
+    background: var(--seal); color: var(--seal-ink);
+  }
+  a.btn.sub { background: transparent; color: var(--seal); }
+  a.btn.sub:hover { background: var(--seal-soft); }
+  a { color: var(--seal); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  .contact { border: 1px solid var(--line); border-radius: 12px; background: var(--paper-soft); padding: 13px 15px; font-size: 14px; margin-top: 16px; }
+  .contact p { margin: 0 0 4px; }
+  .contact p:last-child { margin-bottom: 0; }
+  footer { margin-top: 22px; text-align: center; font-size: 12.5px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="masthead">
+    <div>
+      <p class="brand">Android 앱 · OdongCraft / 오동이작업실</p>
+      <h1>천지인 만세력</h1>
+    </div>
+    <div class="stamp" aria-hidden="true">四柱<br>八字</div>
+  </header>
+
+  <div class="card">
+    <p class="lead">천지인 만세력 - 정통 사주 리포트</p>
+    <p>생년월일시를 입력하면 사주 원국(四柱)·십성·오행 밸런스·대운·세운을 기기 안에서 계산해 보여 주는 만세력 앱입니다. 입력한 정보는 기기에만 저장되며 서버로 전송되지 않습니다.</p>
+
+    <div class="links">
+      <a class="btn" href="privacy-policy.html">개인정보처리방침 보기</a>
+    </div>
+
+    <div class="contact">
+      <p><b>개발자</b>: OdongCraft (오동이작업실)</p>
+      <p><b>문의</b>: <a href="mailto:odongcraft@gmail.com">odongcraft@gmail.com</a></p>
+    </div>
+
+    <p class="note" style="margin-top:14px;">앱에서 제공하는 만세력·사주 해석은 전통 명리학에 기반한 참고·오락용 정보이며, 의학·법률·투자 등 전문적 자문을 대신하지 않습니다.</p>
+  </div>
+
+  <footer>
+    © 2026 오동이작업실 · OdongCraft · 천지인 만세력
+  </footer>
+</div>
+</body>
+</html>
